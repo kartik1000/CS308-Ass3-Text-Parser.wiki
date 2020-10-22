@@ -1,8 +1,8 @@
 # Design
 This document gives us the design of our text parser.
-## Environment
+## <u>Environment</u>
 The implementation will be in Python 3, with Tkinter for the GUI.
-## Design
+## <u>Design</u>
 * Main Function has a choose file button and its trigger function contains all other buttons of the interface
 * Similar to the choose file button all the other buttons have their trigger functions whose functionality was added by all the team members.
 * The refresh button reloads the selected file and gives results based on updated changes on the same file. 
